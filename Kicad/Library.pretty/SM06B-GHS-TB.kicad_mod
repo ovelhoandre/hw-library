@@ -35,7 +35,7 @@
 	(fp_line (start -5.38 -1.38) (end 5.37 -1.38) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 5.37 -1.38) (end 5.37 2.67) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 5.37 2.67) (end -5.38 2.67) (layer F.CrtYd) (width 0.05))
-	(model "/home/lopes/Downloads/jlcpcb_para_kicad/SM06B-GHS-TB/SM06B-GHS-TB.3dshapes/SM06B-GHS-TB.step"
+	(model "${ANDRE_3DMODEL_DIR}/SM06B-GHS-TB.step"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

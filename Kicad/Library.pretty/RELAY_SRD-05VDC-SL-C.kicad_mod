@@ -45,7 +45,7 @@
     (solder_mask_margin 0.102) (tstamp d94ea917-b49d-48fe-b78c-f0a0ba9a13c5))
   (pad "NO" thru_hole circle (at 6.1 6) (size 1.98 1.98) (drill 1.32) (layers "*.Cu" "*.Mask")
     (solder_mask_margin 0.102) (tstamp 922fcac8-0b00-4fd9-9751-9160608b4e61))
-  (model ":ANDRE_3DMODEL_DIR:SRD-05VDC-SL-C.step"
+  (model "${ANDRE_3DMODEL_DIR}/SRD-05VDC-SL-C.step"
     (offset (xyz 0 0 0))
     (scale (xyz 1 1 1))
     (rotate (xyz -90 0 0))

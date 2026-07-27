@@ -101,7 +101,7 @@
 		(uuid "49327cd6-5065-42ff-b7d3-10b4e53c6606")
 	)
 	(embedded_fonts no)
-	(model "/home/lopes/Workspace/Hardware/hw-library/Common/3D/SPVQ380300.step"
+	(model "${ANDRE_3DMODEL_DIR}/SPVQ380300.step"
 		(offset
 			(xyz 0 0 0)
 		)

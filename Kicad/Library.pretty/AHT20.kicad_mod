@@ -220,7 +220,7 @@
 		(uuid "a6ffdd68-cb31-4f52-be66-5305ecbfaa9b")
 	)
 	(embedded_fonts no)
-	(model "/home/lopes/Workspace/Hardware/hw-library/Common/3D/AHT20.step"
+	(model "${ANDRE_3DMODEL_DIR}/AHT20.step"
 		(offset
 			(xyz 0 0 0)
 		)

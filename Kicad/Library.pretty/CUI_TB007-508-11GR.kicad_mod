@@ -59,7 +59,7 @@
     (solder_mask_margin 0.102) (tstamp 27db4013-742c-4cc0-b017-378af1ee933e))
   (pad "11" thru_hole circle (at 50.8 0) (size 2.4 2.4) (drill 1.6) (layers "*.Cu" "*.Mask")
     (solder_mask_margin 0.102) (tstamp 6f424e31-7891-435d-b7fe-ab8d4d09493e))
-  (model ":ANDRE_3DMODEL_DIR:CUI_DEVICES_TB007-508-11GR.step"
+  (model "${ANDRE_3DMODEL_DIR}/CUI_DEVICES_TB007-508-11GR.step"
     (offset (xyz 45.7 -4.9 0))
     (scale (xyz 1 1 1))
     (rotate (xyz -90 0 -90))

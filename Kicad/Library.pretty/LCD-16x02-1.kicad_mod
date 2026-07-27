@@ -106,7 +106,7 @@
   (pad "14" thru_hole oval (at 27.94 0 180) (size 1.8 2.6) (drill 1.2) (layers "*.Cu" "*.Mask") (tstamp 0f64ae9e-b94b-4549-bc20-b4eee40a19b2))
   (pad "15" thru_hole oval (at 30.48508 0.00254 180) (size 1.8 2.6) (drill 1.2) (layers "*.Cu" "*.Mask") (tstamp 0ac77877-7c9f-47ee-8fb9-18acd6ce31b3))
   (pad "16" thru_hole oval (at 33.02 0 180) (size 1.8 2.6) (drill 1.2) (layers "*.Cu" "*.Mask") (tstamp 7c804215-7dce-4815-99b7-f2a487a25355))
-  (model "${KICAD6_3DMODEL_DIR}/Display.3dshapes/RC1602A.wrl"
+  (model "${KICAD6_3DMODEL_DIR}/Display.3dshapes/RC1602A.step"
     (offset (xyz 0 0 0))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 0))

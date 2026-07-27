@@ -240,7 +240,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "0ef48d22-e8f9-4632-830b-3a989893b955")
 	)
-	(model ":ANDRE_3DMODEL_DIR:D_GBJ2510-F.step"
+	(model "${ANDRE_3DMODEL_DIR}/D_GBJ2510-F.step"
 		(offset
 			(xyz 0 0 0)
 		)

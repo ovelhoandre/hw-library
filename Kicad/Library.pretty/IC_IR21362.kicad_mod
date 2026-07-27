@@ -321,7 +321,7 @@
     (solder_mask_margin 0.102) (tstamp 347652d1-6094-49d0-98ec-869b12dff175))
   (pad "28" thru_hole circle (at 0 -33.02) (size 1.6764 1.6764) (drill 1.1176) (layers "*.Cu" "*.Mask")
     (solder_mask_margin 0.102) (tstamp f40f6578-a190-4332-a696-d13628e59772))
-  (model ":ANDRE_3DMODEL_DIR:IC_IR21362.step"
+  (model "${ANDRE_3DMODEL_DIR}/IC_IR21362.step"
     (offset (xyz -7.6 16.5 0))
     (scale (xyz 1 1 1))
     (rotate (xyz -90 0 0))

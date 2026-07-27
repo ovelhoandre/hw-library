@@ -474,7 +474,7 @@
 		(roundrect_rratio 0.090909)
 		(uuid "48e5c458-2b83-4571-a65a-7cca7674270d")
 	)
-	(model "${KICAD6_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TO-252-5_TabPin6.wrl"
+	(model "${KICAD6_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TO-252-5_TabPin6.step"
 		(offset
 			(xyz 0 0 0)
 		)
