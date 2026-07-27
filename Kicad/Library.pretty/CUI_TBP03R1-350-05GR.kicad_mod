@@ -100,17 +100,6 @@
 		(layer "F.SilkS")
 		(uuid "376865c5-777e-4178-9507-e8ae38b33bb3")
 	)
-	(fp_circle
-		(center -3.22 0)
-		(end -3.12 0)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "5a80a6bc-f7c8-48cc-bb12-bb130b0223e8")
-	)
 	(fp_line
 		(start -2.6 -1.45)
 		(end -2.6 8.25)
@@ -190,17 +179,6 @@
 		)
 		(layer "F.Fab")
 		(uuid "5cdcdc42-6aa3-47d7-bd7f-1596148cbdf6")
-	)
-	(fp_circle
-		(center -3.22 0)
-		(end -3.12 0)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.Fab")
-		(uuid "4c66a888-b274-4519-8658-693d0b037f6e")
 	)
 	(pad "1" thru_hole rect
 		(at 0 0)

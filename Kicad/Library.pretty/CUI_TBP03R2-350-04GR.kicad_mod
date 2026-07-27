@@ -1,7 +1,7 @@
 (footprint "CUI_TBP03R2-350-04GR"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0.575 -6.085 0)
@@ -25,18 +25,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "adb54281-3a60-4b9c-8e00-40795a4f9cdf")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -46,6 +34,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58,6 +47,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -101,17 +91,6 @@
 		)
 		(layer "F.SilkS")
 		(uuid "b49ae4fa-a5b5-4507-a48d-1ab8098f16c2")
-	)
-	(fp_circle
-		(center -3.1 0)
-		(end -3 0)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill none)
-		(layer "F.SilkS")
-		(uuid "a796dfd9-2bcf-4e61-8230-42e0b70a1709")
 	)
 	(fp_line
 		(start -2.6 -4.45)
@@ -193,17 +172,6 @@
 		(layer "F.Fab")
 		(uuid "6d800b30-d7ed-4315-af78-6573a641e7c2")
 	)
-	(fp_circle
-		(center -3.1 0)
-		(end -3 0)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill none)
-		(layer "F.Fab")
-		(uuid "ff274c68-67a3-4ea6-ade5-a1c65c30a13b")
-	)
 	(pad "1" thru_hole rect
 		(at 0 0)
 		(size 2.1 2.1)
@@ -240,6 +208,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "2be1cab5-b6c5-48ce-aefc-8b3a5f22ec76")
 	)
+	(embedded_fonts no)
 	(model "${ANDRE_3DMODEL_DIR}/CUI_DEVICES_TBP03R2-350-04GR.step"
 		(offset
 			(xyz -2.15 0.1 -3.5)
