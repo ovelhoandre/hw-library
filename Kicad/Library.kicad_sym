@@ -85779,4 +85779,343 @@
 		  )
 		)
 	)
+	(symbol "SN74AHCT245PWR"
+		(in_bom yes)
+		(on_board yes)
+		(property
+		  "Reference"
+		  "U"
+		  (id 0)
+		  (at 0 16.51 0)
+		  (effects (font (size 1.27 1.27) ) )
+		)
+		(property
+		  "Value"
+		  "SN74AHCT245PWR"
+		  (id 1)
+		  (at 0 -16.51 0)
+		  (effects (font (size 1.27 1.27) ) )
+		)
+		(property
+		  "Footprint"
+		  "Library:TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL"
+		  (id 2)
+		  (at 0 -19.05 0)
+		  (effects (font (size 1.27 1.27) ) hide)
+		)
+		(property
+		  "Datasheet"
+		  "https://lcsc.com/product-detail/74-Series_TI_SN74AHCT245PWR_SN74AHCT245PWR_C10910.html"
+		  (id 3)
+		  (at 0 -21.59 0)
+		  (effects (font (size 1.27 1.27) ) hide)
+		)
+		(property
+		  "LCSC"
+		  "C10910"
+		  (id 5)
+		  (at 0 -24.13 0)
+		  (effects (font (size 1.27 1.27) ) hide)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 -26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer Part Number" "SN74AHCT245PWR"
+			(at 0 -29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+
+		(symbol "SN74AHCT245PWR_0_1"
+		  (rectangle
+		    (start -6.35 13.97)
+		    (end 6.35 -13.97)
+		    (stroke (width 0) (type default) (color 0 0 0 0))
+		    (fill (type background))
+		  )
+		  (circle
+		    (center -5.08 12.70)
+		    (radius 0.38)
+		    (stroke (width 0) (type default) (color 0 0 0 0))
+		    (fill (type none))
+		  )
+		  (pin input line
+		    (at -8.89 11.43 0)
+		    (length 2.54)
+		    (name "DIR" (effects (font (size 1.27 1.27))))
+		    (number "1" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin input line
+		    (at -8.89 8.89 0)
+		    (length 2.54)
+		    (name "A1" (effects (font (size 1.27 1.27))))
+		    (number "2" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin input line
+		    (at -8.89 6.35 0)
+		    (length 2.54)
+		    (name "A2" (effects (font (size 1.27 1.27))))
+		    (number "3" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin input line
+		    (at -8.89 3.81 0)
+		    (length 2.54)
+		    (name "A3" (effects (font (size 1.27 1.27))))
+		    (number "4" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin input line
+		    (at -8.89 1.27 0)
+		    (length 2.54)
+		    (name "A4" (effects (font (size 1.27 1.27))))
+		    (number "5" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin input line
+		    (at -8.89 -1.27 0)
+		    (length 2.54)
+		    (name "A5" (effects (font (size 1.27 1.27))))
+		    (number "6" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin input line
+		    (at -8.89 -3.81 0)
+		    (length 2.54)
+		    (name "A6" (effects (font (size 1.27 1.27))))
+		    (number "7" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin input line
+		    (at -8.89 -6.35 0)
+		    (length 2.54)
+		    (name "A7" (effects (font (size 1.27 1.27))))
+		    (number "8" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin input line
+		    (at -8.89 -8.89 0)
+		    (length 2.54)
+		    (name "A8" (effects (font (size 1.27 1.27))))
+		    (number "9" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin power_in line
+		    (at -8.89 -11.43 0)
+		    (length 2.54)
+		    (name "GND" (effects (font (size 1.27 1.27))))
+		    (number "10" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin output line
+		    (at 8.89 -11.43 180)
+		    (length 2.54)
+		    (name "B8" (effects (font (size 1.27 1.27))))
+		    (number "11" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin output line
+		    (at 8.89 -8.89 180)
+		    (length 2.54)
+		    (name "B7" (effects (font (size 1.27 1.27))))
+		    (number "12" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin output line
+		    (at 8.89 -6.35 180)
+		    (length 2.54)
+		    (name "B6" (effects (font (size 1.27 1.27))))
+		    (number "13" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin output line
+		    (at 8.89 -3.81 180)
+		    (length 2.54)
+		    (name "B5" (effects (font (size 1.27 1.27))))
+		    (number "14" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin output line
+		    (at 8.89 -1.27 180)
+		    (length 2.54)
+		    (name "B4" (effects (font (size 1.27 1.27))))
+		    (number "15" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin output line
+		    (at 8.89 1.27 180)
+		    (length 2.54)
+		    (name "B3" (effects (font (size 1.27 1.27))))
+		    (number "16" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin output line
+		    (at 8.89 3.81 180)
+		    (length 2.54)
+		    (name "B2" (effects (font (size 1.27 1.27))))
+		    (number "17" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin output line
+		    (at 8.89 6.35 180)
+		    (length 2.54)
+		    (name "B1" (effects (font (size 1.27 1.27))))
+		    (number "18" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin input line
+		    (at 8.89 8.89 180)
+		    (length 2.54)
+		    (name "~{OE}" (effects (font (size 1.27 1.27))))
+		    (number "19" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin power_in line
+		    (at 8.89 11.43 180)
+		    (length 2.54)
+		    (name "VCC" (effects (font (size 1.27 1.27))))
+		    (number "20" (effects (font (size 1.27 1.27))))
+		  )
+		)
+	)
+	(symbol "2N7002"
+		(in_bom yes)
+		(on_board yes)
+		(property
+		  "Reference"
+		  "Q"
+		  (id 0)
+		  (at 0 10.16 0)
+		  (effects (font (size 1.27 1.27) ) )
+		)
+		(property
+		  "Value"
+		  "2N7002"
+		  (id 1)
+		  (at 0 -10.16 0)
+		  (effects (font (size 1.27 1.27) ) )
+		)
+		(property
+		  "Footprint"
+		  "Library:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+		  (id 2)
+		  (at 0 -12.70 0)
+		  (effects (font (size 1.27 1.27) ) hide)
+		)
+		(property
+		  "Datasheet"
+		  "https://lcsc.com/product-detail/MOSFET_2N7002-7002_C8545.html"
+		  (id 3)
+		  (at 0 -15.24 0)
+		  (effects (font (size 1.27 1.27) ) hide)
+		)
+		(property
+		  "LCSC"
+		  "C8545"
+		  (id 5)
+		  (at 0 -17.78 0)
+		  (effects (font (size 1.27 1.27) ) hide)
+		)
+		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
+			(at 0 -20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer Part Number" "2N7002"
+			(at 0 -22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+
+		(symbol "2N7002_0_1"
+		  (polyline
+		    (pts
+		      (xy 0.00 1.78) (xy 2.54 1.78) (xy 2.54 2.54) (xy 5.08 2.54) (xy 5.08 0.51)
+		    )
+		    (stroke (width 0) (type default) (color 0 0 0 0))
+		    (fill (type none))
+		  )
+		  (polyline
+		    (pts
+		      (xy 0.00 -0.00) (xy 2.54 -0.00) (xy 2.54 -2.54) (xy 5.08 -2.54) (xy 5.08 -0.76)
+		    )
+		    (stroke (width 0) (type default) (color 0 0 0 0))
+		    (fill (type none))
+		  )
+		  (polyline
+		    (pts
+		      (xy 2.54 -1.78) (xy 0.00 -1.78)
+		    )
+		    (stroke (width 0) (type default) (color 0 0 0 0))
+		    (fill (type none))
+		  )
+		  (polyline
+		    (pts
+		      (xy -0.51 2.29) (xy -0.51 -2.29)
+		    )
+		    (stroke (width 0) (type default) (color 0 0 0 0))
+		    (fill (type none))
+		  )
+		  (polyline
+		    (pts
+		      (xy 0.00 2.29) (xy 0.00 1.27)
+		    )
+		    (stroke (width 0) (type default) (color 0 0 0 0))
+		    (fill (type none))
+		  )
+		  (polyline
+		    (pts
+		      (xy 0.00 -0.51) (xy 0.00 0.51)
+		    )
+		    (stroke (width 0) (type default) (color 0 0 0 0))
+		    (fill (type none))
+		  )
+		  (polyline
+		    (pts
+		      (xy 0.00 -2.29) (xy 0.00 -1.27)
+		    )
+		    (stroke (width 0) (type default) (color 0 0 0 0))
+		    (fill (type none))
+		  )
+		  (polyline
+		    (pts
+		      (xy -2.54 -0.00) (xy -0.51 -0.00)
+		    )
+		    (stroke (width 0) (type default) (color 0 0 0 0))
+		    (fill (type none))
+		  )
+		  (polyline
+		    (pts
+		      (xy 6.10 0.51) (xy 5.59 0.51) (xy 4.57 0.51) (xy 4.06 0.51)
+		    )
+		    (stroke (width 0) (type default) (color 0 0 0 0))
+		    (fill (type none))
+		  )
+		  (polyline
+		    (pts
+		      (xy 0.00 -0.00) (xy 1.52 -0.51) (xy 1.52 0.51) (xy 0.00 -0.00)
+		    )
+		    (stroke (width 0) (type default) (color 0 0 0 0))
+		    (fill (type background))
+		  )
+		  (polyline
+		    (pts
+		      (xy 5.08 0.51) (xy 4.32 -0.76) (xy 5.84 -0.76) (xy 5.08 0.51)
+		    )
+		    (stroke (width 0) (type default) (color 0 0 0 0))
+		    (fill (type background))
+		  )
+		  (pin passive line
+		    (at 2.54 5.08 270)
+		    (length 2.54)
+		    (name "D" (effects (font (size 1.27 1.27))))
+		    (number "3" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin input line
+		    (at -5.08 -0.00 0)
+		    (length 2.54)
+		    (name "G" (effects (font (size 1.27 1.27))))
+		    (number "1" (effects (font (size 1.27 1.27))))
+		  )
+		  (pin passive line
+		    (at 2.54 -5.08 90)
+		    (length 2.54)
+		    (name "S" (effects (font (size 1.27 1.27))))
+		    (number "2" (effects (font (size 1.27 1.27))))
+		  )
+		)
+	)
 )
